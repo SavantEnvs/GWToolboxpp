@@ -1,0 +1,10 @@
+project: savantenvs/GWToolboxpp
+target: atex
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/atex/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_atex
+    libfuzzer: true
+    timeout: 5

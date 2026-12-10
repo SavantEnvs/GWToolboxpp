@@ -1,0 +1,10 @@
+project: savantenvs/GWToolboxpp
+target: settingsdoc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/settingsdoc/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_settingsdoc
+    libfuzzer: true
+    timeout: 5

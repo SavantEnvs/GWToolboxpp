@@ -1,0 +1,10 @@
+project: savantenvs/GWToolboxpp
+target: toolboxini
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/toolboxini/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_toolboxini
+    libfuzzer: true
+    timeout: 5
